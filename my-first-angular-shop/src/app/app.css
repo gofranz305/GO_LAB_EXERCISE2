@@ -1,0 +1,162 @@
+
+.topbar {
+  background: #011827;
+  color: #fff;
+  padding: 14px 18px;
+
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  justify-content: space-between;
+
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.search {
+  display: flex;
+  gap: 8px;
+  flex: 1;
+  max-width: 520px;
+}
+
+.search input {
+  flex: 1;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+}
+
+.search button {
+  padding: 10px 14px;
+  background: #598ffa;
+  color: #000;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.cart {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-weight: 700;
+}
+
+.cart-badge {
+  background: #598ffa;
+  color: #000;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+
+.layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 18px;
+  padding: 18px;
+  box-sizing: border-box;
+}
+
+.sidebar {
+  background: #0b2536;
+  padding: 16px;
+  border-radius: 10px;
+  height: fit-content;
+}
+
+.menu-title {
+  color: #fff;
+  margin: 0 0 12px 0;
+}
+
+.sidebar a {
+  display: block;
+  color: #ede5e5;
+  text-decoration: none;
+  padding: 10px 10px;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.sidebar a:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.sidebar hr {
+  border: none;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.15);
+  margin: 12px 0;
+}
+
+.main {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.section-title {
+  color: #fff;
+  margin: 0 0 16px 0;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.product-card {
+  background: #748cab;
+  border-radius: 12px;
+  padding: 14px;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.product-card h3 {
+  margin: 8px 0;
+}
+
+.price {
+  color: #03045e;
+  font-weight: 800;
+}
+
+.product-card button {
+  padding: 10px 14px;
+  background: #003049;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.product-card button:hover {
+  background: #001d2e;
+}
+
+.footer {
+  text-align: center;
+  padding: 14px;
+  background: #598ffa;
+  color: #000;
+}
